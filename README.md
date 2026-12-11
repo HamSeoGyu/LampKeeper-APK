@@ -5,7 +5,7 @@
 
 ## 다운로드
 
-**[LampKeeper_v1.0.apk 내려받기](https://github.com/HamSeoGyu/LampKeeper-APK/releases/download/v1.0/LampKeeper_v1.0.apk)** (약 1.4MB, Android 7.0 이상)
+**[LampKeeper_v1.0.apk 내려받기](https://github.com/HamSeoGyu/LampKeeper-APK/releases/download/v1.0/LampKeeper_v1.0.apk)** (약 3.2MB, Android 7.0 이상)
 
 1. 안드로이드 폰에서 위 링크를 눌러 APK를 받습니다.
 2. 받은 파일을 엽니다. 플레이 스토어 밖의 앱이라 "출처를 알 수 없는 앱" 안내가 나오면 설치를 허용합니다.
